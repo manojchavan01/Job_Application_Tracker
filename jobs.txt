@@ -1,0 +1,3 @@
+Google,cloud computing,applied,20/5/2025
+apple,data Science,Applied,10/3/2026
+Amazon,AI engineer,Intrview,22/5/2024
